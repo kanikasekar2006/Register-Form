@@ -1,0 +1,133 @@
+
+<html>
+    <head>
+        <title>Register form</title>
+    </head>
+    <body>
+        <center>
+        <form action="login.html"  name="register" onsubmit=" return funregister()">
+            <h1>REGISTER FORM</h1>
+            <label title ="First name">FN</label>
+            <input type="text"  placeholder="enter your first name" id="b"  /><br>
+            <label title="Lastname">LN</label>
+            <input type="text" placeholder="enter your last name" id="l" /><br>
+            <label title ="Date of Birth">D.O.B</label>
+            <input type="date"  placeholder="DD-MM-YYYY" id="p"  /><br>
+            <label>Mobile.No</label>
+            <input type="number" placeholder="enter your no" id="u" /><br>
+            <label title ="username">UN</label>
+            <input type="text" placeholder="enter your user name" id="w"  /><br>
+            <label>Password </label>
+            <input type="password"  placeholder="enter your password" id="i" /><br>
+            <label title ="conform password">CN</label>
+            <input type="password"  placeholder="conform passsword" id="q"  /><br>
+            <button>REGISTER </button>
+        </form>
+        </center>
+        <script>
+            function funregister()
+            {
+            
+                var y=document.getElementById("b").value;
+                if(y=="" || y==null)
+                {
+                    alert("please enter your first name");
+                    return false;
+                }
+                var a=document.getElementById("l").value;
+                if(a=="" || a==null)
+                {
+                    alert("please enter your last name");
+                    return false;
+                }
+                var t=document.getElementById("p").value;
+                if(t=="" || t==null)
+                {
+                    alert("please enter your date of birth");
+                    return false;
+                }
+                var h=document.getElementById("u").value;
+                if(h=="" || h==null)
+                {
+                    alert("please enter your mobile number");
+                    return false;
+                }
+                let j=document.getElementById("w").value;
+                if(j=="" || j==null)
+                {
+                    alert("please enter your username");
+                    return false;
+                }
+                let c=document.getElementById("i").value;
+                if(c=="" || c==null)
+                {
+                    alert("please enter your password");
+                    return false;
+                }
+                var s=document.getElementById("q").value;
+                if(s=="" || s==null)
+                {
+                    alert("please conform password");
+                    return false;
+                }
+              
+                if (c!==s) 
+                {
+                    alert("Passwords do not match.");
+                    return false;
+                }
+
+                // Save to localStorage
+                localStorage.setItem("j", j);
+                localStorage.setItem("c", c);
+
+                // Redirect to login page
+                window.location.href = "login.html";
+                return false;
+            }
+            
+        </script>
+        
+            <style>
+                h1{
+                    color:white;
+                    background-color: rgb(13, 3, 40);
+                    width: max-screen;
+                    padding: 2;
+                    border-radius: 10px;
+                    
+                }
+                body{
+                    background-color: rgb(54, 14, 54);
+                   
+                }
+                 
+                
+                form {
+                        background-color: rgb(3, 66, 77);
+                        padding: 20px;
+                        width: 400px;
+                        margin-top: 40px;
+                        border-radius: 10px;
+                    }
+
+                button {
+                        width: 30%;
+                        padding: 10px;
+                        background-color: rgb(19, 124, 124);
+                        color: white;
+                        font-size: 18px;
+                        border: none;
+                        border-radius: 5px;
+                        cursor: pointer;
+                    }
+                center {
+                        display: flex;
+                        justify-content: center;
+                    }
+    
+                    
+                    
+            </style>    
+    </body>          
+</html>    
